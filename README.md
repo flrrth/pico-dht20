@@ -1,7 +1,9 @@
+
+
 # pico-dht20
 
 This is a MicroPython library for the Raspberry Pi Pico and the 
-[DHT20](http://www.aosong.com/en/products-67.html) temperature and humidity sensor.
+[DHT20](http://www.aosong.com/en/products-67.html) temperature and humidity sensor. The DHT20 uses I2C address `0x38`.
 
 ## Example
 ```python
